@@ -1,5 +1,13 @@
 # CHANGE LOG
 
+## Version 1.0.9 _(December 02, 2026)_
+
+### Updated
+
+- System events optimised.
+- Minor bug fixes.
+- Code optimisation and performance enhancement.
+
 ## Version 1.0.8 _(December 02, 2026)_
 
 ### Updated
