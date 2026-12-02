@@ -1,5 +1,13 @@
 # CHANGE LOG
 
+## Version 1.0.8 _(December 02, 2026)_
+
+### Updated
+
+- System event optimised for `utm_visit` event on fist Install.
+- Minor bug fixes.
+- Code optimisation and performance enhancement.
+
 ## Version 1.0.7 _(November 27, 2026)_
 
 ### Updated
